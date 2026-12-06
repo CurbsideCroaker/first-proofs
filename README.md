@@ -33,6 +33,24 @@ The `1000.yaml` entry "Schur's theorem" points at a Wikidata item that covers se
 
 The proof sums a primitive root of unity over one full period.
 
+### Kőnig's theorem — [`FirstProofs/Konig.lean`](FirstProofs/Konig.lean)
+
+| Theorem | Statement | Lean name |
+| :--- | :--- | :--- |
+| Weak duality | No matching in a bipartite graph is larger than any vertex cover | `FirstProofs.matching_card_le_cover_card` |
+| Kőnig's theorem | In a bipartite graph, the largest matching and the smallest vertex cover have the same size | `FirstProofs.konig_max_matching_eq_min_cover` |
+
+Derived from Hall's marriage theorem (in Mathlib) by adding dummy vertices.
+
+### Euler's theorem in geometry — [`FirstProofs/EulerTriangle.lean`](FirstProofs/EulerTriangle.lean)
+
+| Theorem | Statement | Lean name |
+| :--- | :--- | :--- |
+| Euler's theorem | For any triangle, the distance d between circumcenter and incenter satisfies d² = R(R − 2r) | `FirstProofs.dist_incenter_circumcenter_sq` |
+| Euler's inequality | R ≥ 2r | `FirstProofs.two_mul_inradius_le_circumradius` |
+
+Stated with Mathlib's own `incenter`, `inradius`, `circumcenter` and `circumradius`, for a triangle in any Euclidean affine space.
+
 ## Warm-up classics
 
 | Theorem | Statement | Lean name |
