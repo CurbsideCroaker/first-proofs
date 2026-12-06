@@ -4,10 +4,11 @@
 
 Classical theorems proved in Lean 4 with Mathlib. A passing build means the computer has checked every step of every proof.
 
-## Ramsey's theorem (not yet in Mathlib)
+## Theorems not yet in Mathlib
 
-Mathlib's own trackers list both of these as not yet formalized in Mathlib
-(`docs/100.yaml` entry 31, and "Theorem on friends and strangers" in `docs/1000.yaml`).
+Mathlib's own trackers (`docs/100.yaml` and `docs/1000.yaml`) list these as not yet formalized in Mathlib.
+
+### Ramsey's theorem — [`FirstProofs/Ramsey.lean`](FirstProofs/Ramsey.lean)
 
 | Theorem | Statement | Lean name |
 | :--- | :--- | :--- |
@@ -15,7 +16,22 @@ Mathlib's own trackers list both of these as not yet formalized in Mathlib
 | Friends and strangers | Among any six people there are three mutual friends or three mutual strangers | `FirstProofs.friends_and_strangers` |
 | Six is optimal | The 5-cycle has neither, so R(3, 3) = 6 | `FirstProofs.pentagon_no_mono_triangle` |
 
-Proofs: [`FirstProofs/Ramsey.lean`](FirstProofs/Ramsey.lean).
+### Schur's theorem — [`FirstProofs/Schur.lean`](FirstProofs/Schur.lean)
+
+| Theorem | Statement | Lean name |
+| :--- | :--- | :--- |
+| Multicolour Ramsey for triangles | With r colours, 2, 3, 6, 17, … vertices force a monochromatic triangle | `FirstProofs.mono_triangle` |
+| Schur's theorem | For every r there is N such that any r-colouring of 1, …, N has x, y, x + y of one colour | `FirstProofs.schur` |
+
+The `1000.yaml` entry "Schur's theorem" points at a Wikidata item that covers several theorems named after Schur; this is the one in Ramsey theory.
+
+### Mirsky–Newman theorem — [`FirstProofs/MirskyNewman.lean`](FirstProofs/MirskyNewman.lean)
+
+| Theorem | Statement | Lean name |
+| :--- | :--- | :--- |
+| Mirsky–Newman | If finitely many arithmetic progressions split the integers into disjoint pieces, the largest modulus occurs at least twice (unless there is only one progression) | `FirstProofs.mirsky_newman` |
+
+The proof sums a primitive root of unity over one full period.
 
 ## Warm-up classics
 

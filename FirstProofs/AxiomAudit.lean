@@ -1,5 +1,7 @@
 import FirstProofs.Classics
 import FirstProofs.Ramsey
+import FirstProofs.Schur
+import FirstProofs.MirskyNewman
 
 /-! On every build, print the axioms each theorem depends on. They should be only Lean's
 standard axioms (propext, Classical.choice, Quot.sound); a `sorry` would show up as `sorryAx`. -/
@@ -11,3 +13,6 @@ standard axioms (propext, Classical.choice, Quot.sound); a `sorry` would show up
 #print axioms FirstProofs.ramsey
 #print axioms FirstProofs.friends_and_strangers
 #print axioms FirstProofs.pentagon_no_mono_triangle
+#print axioms FirstProofs.mono_triangle
+#print axioms FirstProofs.schur
+#print axioms FirstProofs.mirsky_newman
