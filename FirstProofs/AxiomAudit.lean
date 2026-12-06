@@ -1,7 +1,7 @@
 import FirstProofs.Classics
 
-/-! 각 정리가 Lean 표준 공리(propext, Classical.choice, Quot.sound) 말고는
-아무것도 기대지 않는다는 것을 빌드할 때마다 출력해 보인다. `sorry`를 썼다면 `sorryAx`가 뜬다. -/
+/-! On every build, print the axioms each theorem depends on. They should be only Lean's
+standard axioms (propext, Classical.choice, Quot.sound); a `sorry` would show up as `sorryAx`. -/
 
 #print axioms FirstProofs.sum_odd
 #print axioms FirstProofs.primes_infinite

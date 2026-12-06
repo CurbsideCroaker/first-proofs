@@ -1,26 +1,28 @@
 # first-proofs
 
-[![Lean Action CI](../../actions/workflows/lean_action_ci.yml/badge.svg)](../../actions/workflows/lean_action_ci.yml)
+**English** | [한국어](README.ko.md)
 
-Lean 4 + Mathlib으로 쓴 고전 정리 네 개. 빌드가 통과하면 컴퓨터가 증명을 한 줄도 빠짐없이 검사했다는 뜻이다.
+[![Lean Action CI](https://github.com/CurbsideCroaker/first-proofs/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/CurbsideCroaker/first-proofs/actions/workflows/lean_action_ci.yml)
 
-| 정리 | 뜻 | Lean 이름 |
+Four classical theorems, proved in Lean 4 with Mathlib. A passing build means the computer has checked every step of every proof.
+
+| Theorem | Statement | Lean name |
 | :--- | :--- | :--- |
-| 홀수의 합 | 1 + 3 + ⋯ + (2n − 1) = n² | `FirstProofs.sum_odd` |
-| 유클리드 | 소수는 끝없이 많다 (n! + 1의 가장 작은 소인수) | `FirstProofs.primes_infinite` |
-| √2 | a² = 2b² 이면 b = 0 (무한 강하법) | `FirstProofs.sq_eq_two_mul_sq` |
-| 두 제곱수의 합 | a² + b² 를 4로 나눈 나머지는 3이 아니다 | `FirstProofs.sum_two_sq_mod_four_ne_three` |
+| Sum of odd numbers | 1 + 3 + ⋯ + (2n − 1) = n² | `FirstProofs.sum_odd` |
+| Euclid | There are infinitely many primes (smallest prime factor of n! + 1) | `FirstProofs.primes_infinite` |
+| √2 | If a² = 2b², then b = 0 (infinite descent) | `FirstProofs.sq_eq_two_mul_sq` |
+| Sums of two squares | a² + b² never leaves remainder 3 mod 4 | `FirstProofs.sum_two_sq_mod_four_ne_three` |
 
-증명은 [`FirstProofs/Classics.lean`](FirstProofs/Classics.lean)에 있다.
+The proofs are in [`FirstProofs/Classics.lean`](FirstProofs/Classics.lean).
 
-## 확인하는 법
+## How to check
 
-Lean 버전은 `lean-toolchain`(leanprover/lean4:v4.37.0-rc2)을 따른다.
+The Lean version follows `lean-toolchain` (leanprover/lean4:v4.37.0-rc2).
 
 ```bash
-lake exe cache get   # Mathlib 미리 컴파일된 파일 받기
-lake build           # 전체 빌드
+lake exe cache get   # download precompiled Mathlib
+lake build           # build everything
 ```
 
-[`FirstProofs/AxiomAudit.lean`](FirstProofs/AxiomAudit.lean)이 빌드할 때마다 각 정리의 공리를 출력한다.
-모두 `[propext, Classical.choice, Quot.sound]` 뿐이고, `sorry`는 없다.
+[`FirstProofs/AxiomAudit.lean`](FirstProofs/AxiomAudit.lean) prints the axioms of each theorem on every build.
+All of them are only `[propext, Classical.choice, Quot.sound]`, with no `sorry`.
